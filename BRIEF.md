@@ -84,7 +84,7 @@ Simpan juga ke-10 kandidat + alasan eliminasi di `CANDIDATES.md` (audit QC).
 - [x] main.py 2× byte-identik (sha256: 31d43e24aeadbde456302332b03c36c4d6109c64de6f0bf1f9bc07f779b365e4)
 - [x] Revisi via edit (≥2 pesan write/edit, file final bukan 1× tulis) — main.py docstring direvisi via edit setelah run pertama
 - [ ] Kit check lolos (transcripts_present + transcripts_witnessed bila ada; thinking_reproduces ≥30%)
-- [ ] `git status` bersih, tanpa file kit ter-commit
+- [x] `git status` bersih, tanpa file kit ter-commit — commit 5a56f19ff46601c7608996c2aed6768170368382, status CLEAN
 - [x] BRIEF.md lengkap (semua seksi A–F terisi)
 - [x] CANDIDATES.md ada (bounty teks)
 - [ ] Masthead = jumlah TER-RENDER (news-image — hitung manual di gambar) — N/A (bounty teks)
